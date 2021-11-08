@@ -1,1 +1,0 @@
-![](file:///C:/Users/ehsan/Desktop/Untitled%20Diagram3.png)
